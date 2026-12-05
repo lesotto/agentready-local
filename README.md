@@ -12,6 +12,8 @@ Demo login: `demo@agentready.news` / `agentready` (or "Open demo workspace").
 
 ## Deploy on Vercel
 
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Flesotto%2Fagentready-local&env=ANTHROPIC_API_KEY,OPENAI_API_KEY&envDescription=Each%20AI%20key%20turns%20that%20model%20on.%20GEMINI_API_KEY%20and%20XAI_API_KEY%20are%20optional.&project-name=agentready-local)
+
 1. In Vercel: **Add New → Project → Import** this GitHub repo. Leave framework as "Other"; `vercel.json` already sets the build (`npm run vercel-build`, which writes a Build Output API bundle to `.vercel/output`).
 2. Add environment variables (Settings → Environment Variables). Each key you add turns that model on:
 
