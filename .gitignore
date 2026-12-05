@@ -1,0 +1,7 @@
+node_modules
+dist
+data.db*
+media
+.vercel
+.env
+__pycache__
